@@ -63,3 +63,8 @@ description of what happened. Remove personal paths from logs before sharing.
 Prism is an independent prototype. DXVK is maintained at
 https://github.com/doitsujin/dxvk and is downloaded directly from its releases.
 No DXVK binaries are bundled with Prism.
+
+## Support Prism
+
+If Prism is useful to you, you can support its development on
+[Cash App](https://cash.app/$jdeane74). Thank you!
